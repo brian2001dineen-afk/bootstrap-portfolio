@@ -47,13 +47,22 @@ h2 {
     background-color: #dbdcde;
 }
 
-#portfolio .card-title {
+#portfolio .card-title{
     color: #1f7798;
     font-size: 1.2rem;
 }
 
 #portfolio .btn-outline-secondary:hover {
     background-color: #1f7798;
+}
+
+.btn-primary {
+    background-color: #1f7798;
+    border-color: #1f7798;
+}
+.btn-primary:hover{
+    background-color: #1d6d8a;
+    border-color: #1d6d8a;
 }
 
 #portfolio .card-text {
@@ -64,6 +73,10 @@ h2 {
 
 #contact {
     background-color: white;
+}
+
+#contact .form-label {
+    color: #1f7798;
 }
 
 /* Media queries */
